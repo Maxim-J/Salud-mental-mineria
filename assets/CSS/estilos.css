@@ -115,3 +115,68 @@ p {
     margin-left: auto;
     margin-right: auto;
 }
+/*colores mezclados*/
+.metalico {
+  background: linear-gradient(
+    135deg,
+    #b8b8b8 0%,
+    #ffffff 25%,
+    #a0a0a0 50%,
+    #ffffff 75%,
+    #b8b8b8 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.dorado {
+  background: linear-gradient(
+    135deg,
+    #ffb603 0%,
+    #fcc906 25%,
+    #fbd733 50%,
+    #ffe984 75%,
+    #ffd700 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.cafe-crema {
+  background: linear-gradient(
+    135deg,
+    #ffe4a3 0%,
+    #ab8b74 25%,
+    #765848 50%,
+    #999999 75%,
+    #2d3239 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+.page-header--cafe {
+  background: linear-gradient(135deg, #ffe4a3, #ab8b74, #765848);
+}
+.azul {
+  background: linear-gradient(
+    135deg,
+    #9ed4b1 0%,
+    #748db0 25%,
+    #515c8e 50%,
+    #32386e 75%,
+    #232945 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+.page-header--azul {
+  background: linear-gradient(135deg, #9ed4b1, #748db0, #515c8e);
+}

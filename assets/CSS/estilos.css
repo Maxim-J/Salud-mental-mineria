@@ -1,0 +1,117 @@
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+h1 {
+    color:rgb(145, 130, 244);
+    text-align: center;
+    background-color: bisque;
+    border-radius: 20%;
+    padding: 4px 4px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.img-info {
+    max-width: 300px;        /* Ajusta el tamaño de la imagen */
+    margin-right: 20px;      /* Espacio entre la imagen y el texto */
+}
+h2 {
+    color:rgb(105, 105, 107);
+    text-align: center;
+    background-color: rgb(250, 248, 246);
+    border-radius: 0%;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    clear: both;
+    display: flex;
+    align-items: center;
+}
+#parrafo {
+    color:rgb(105, 105, 107);
+    text-align: center;
+    background-color: rgb(250, 248, 246);
+    border-radius: 0%;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    clear: both;
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+#parrafo2 {
+    color:rgb(105, 105, 107);
+    text-align: center;
+    background-color: rgb(250, 248, 246);
+    border-radius: 2%;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    clear: both;
+    font-size: 1.5em;
+    font-weight: bold;
+    overflow: hidden;
+}
+#parrafo2 img {
+    float: right;
+    margin-left: 20px;
+}
+#parrafo3 {
+    color:rgb(65, 60, 60);
+    text-align: center;
+    background-color: rgb(223, 189, 78);
+    border-radius: 2%;
+    font-weight: bold;
+    font-size: 2em;
+}
+#parrafo3 button {
+    font-size: 0.7em;
+    color:rgb(65, 60, 60);
+    background-color: rgb(133, 209, 178);
+}
+nav {
+  background-color: #f0ecee; /* Color de fondo */
+  overflow: hidden;         /* Para contener los enlaces flotantes */
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  clear: both;
+}
+nav a {
+  float: left;             /* Hace que los enlaces se pongan uno al lado del otro */
+  color: rgb(79, 76, 76);            /* Color del texto */
+  padding: 16px 16px;      /* Espaciado interno */
+  text-decoration: none;   /* Quita el subrayado */
+}
+nav a:hover {
+  background-color: #7f7278;  /* Color de fondo al pasar el mouse */
+  color: rgb(9, 9, 9);            /* Color de texto al pasar el mouse */
+ }
+
+#imagenes-ayuda {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+#imagenes-ayuda img {
+    margin: 10px;
+    max-width: 45%; /* Asegura que ambas quepan en la misma línea */
+}
+#imagen-busca-ayuda {
+    display: flex;
+    justify-content: center;
+}
+p {
+    color: rgb(8, 10, 10);
+    text-align: center;
+    background-color: #7f7278;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
